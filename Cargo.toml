@@ -1,0 +1,9 @@
+[package]
+name = "kernel-swarm"
+version = "0.1.0"
+edition = "2021"
+description = "Collective behavior systems: boids flocking, predator-prey dynamics"
+license = "MIT"
+repository = "https://github.com/Unstable-Kernel/swarm"
+
+[dependencies]
